@@ -1,0 +1,28 @@
+ body{
+      background-color: antiquewhite;
+      font-family: sans-serif;
+      color: rgb(234, 127, 255);
+    }
+    h1{
+      font-size: 25px;
+      text-align: center;
+      text-shadow: 2px 2px 4px;
+
+    }
+
+    h2{
+      font-size: 25px;
+      font-weight: bold;
+      text-align: center;
+      font-style: italic;
+      color: rgb(180, 70, 156);
+    }
+    p{
+        color: rgb(2, 0, 139);
+        overflow-wrap: break-word;
+        text-align: justify;
+        word-spacing: 5px;
+    }
+    img{
+        width: 1px;
+    }
